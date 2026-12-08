@@ -10,8 +10,8 @@ Menomittari on full stack -sovellus: käyttäjä tuo tilitapahtumat CSV-tiedosto
 
 Menomittari on oma ideani, ja toteutin sen Web-ohjelmoinnin kurssin lopputyönä elo–lokakuussa 2026. Koodin kirjoitti koodausagentti, mutta päätökset tein minä. Ihminen oli mukana jokaisessa vaiheessa (*human in the loop*):
 
-- **Minä:** tuotetavoite ja MVP:n rajaus, arkkitehtuuri- ja teknologiavalinnat agentin kanssa keskustellen, agentin työohje ([AGENTS.md](AGENTS.md)) sekä jokaisen vaiheen testaus selaimessa ja hyväksyntä.
-- **Agentti:** koodi, automaattiset testit ja jokaisen vaiheen työseloste suunnitelmien pohjalta.
+- **Minä:** tuotetavoite ja MVP:n rajaus, arkkitehtuuri- ja teknologiavalinnat agentin kanssa keskustellen, agentin työohjeen sisältö ([AGENTS.md](AGENTS.md)) sekä jokaisen vaiheen testaus selaimessa ja hyväksyntä.
+- **Agentti:** koodi, automaattiset testit, suunnitteludokumentit sovittujen päätösten pohjalta ja jokaisen vaiheen työseloste.
 - **Työtapa:** jokainen vaihe tehtiin omalla haarallaan. Agentti ei saanut yhdistää muutoksia päähaaraan, vaan tarkistin ja yhdistin ne itse.
 
 Työselosteet (`docs/p0-XX-oppituntimateriaali.md`) ovat agentin kirjoittamia selityksiä jokaisen vaiheen valinnoista ja toteutuksesta. Kävin ne läpi, jotta ymmärrän ja voin perustella ratkaisut.
@@ -67,6 +67,8 @@ bash scripts/check.sh
 Skripti ajaa frontendin testit (Vitest), tyyppitarkistuksen, lintin ja koosteen sekä backendin migraatiot ja testit (pytest). Se on testattu Windowsissa.
 
 ## Dokumentaatio
+
+Dokumenttien tekstit on kirjoittanut koodausagentti yhdessä sovittujen päätösten pohjalta. Lue [docs/README.md](docs/README.md), jos haluat tietää, miksi ne ovat mukana sellaisinaan.
 
 | Dokumentti | Sisältö |
 | --- | --- |
